@@ -4,10 +4,10 @@ I’m Kamaldeep Kaur, a cybersecurity and GRC professional with 5 years of exper
 
 I specialize in:
 
-Enterprise Risk Assessments & Control Gap Analysis
-Regulatory & Framework Mapping (NIST, ISO 27001, PCI DSS, SOC 2)
-Compliance Operations & Audit Readiness
-Fraud & Financial Risk Analysis
+- Enterprise Risk Assessments & Control Gap Analysis
+- Regulatory & Framework Mapping (NIST, ISO 27001, PCI DSS, SOC 2)
+- Compliance Operations & Audit Readiness
+- Fraud & Financial Risk Analysis
 
 I’m passionate about bridging the gap between technical cybersecurity risks and strategic business objectives. I enjoy creating structured governance processes, supporting audits, and improving organizational compliance maturity.
 
